@@ -1,5 +1,14 @@
 let cart = [];
 
+const savedCart = localStorage.getItem("cart");
+if (savedCart) {
+    cart = JSON.parse(savedCart);
+};
+
+function saveCart() {
+    localStorage.setItem("cart", JSON.stringify(cart));
+};
+
 const productsContainer = document.getElementById('productsContainer');
 const cartItemsDiv = document.getElementById('cartItems');
 const cartTotalSpan = document.getElementById('cartTotal');
@@ -9,16 +18,19 @@ const filterSelect = document.getElementById('filter');
 
 const addToCart = (product) => {
     cart.push(product);
+    saveCart();
     renderCart();
 };
 
 const removeFromCart = (index) => {
     cart.splice(index, 1);
+    saveCart();
     renderCart();
 };
 
 const clearCart = () => {
     cart = [];
+    saveCart();
     renderCart();
 };
 
@@ -106,6 +118,7 @@ const init = () => {
     if (filterSelect) {
         filterSelect.addEventListener('change', filterProducts);
     }
+    renderCart();
 };
 
 init();
