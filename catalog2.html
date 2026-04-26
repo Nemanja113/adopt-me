@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приюти меня - Каталог товаров</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <header>
+        <center>
+            <h1>Приюти меня</h1>
+        </center>
+        <h2>Меню</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="сatalog.html">Каталог наших питомцев</a></li>
+                <li>Каталог товаров</li>
+            </ul>
+        </nav>
+        <hr>
+    </header>
+    <main>
+        <center>
+            <h2>Каталог товаров</h2>
+        </center>
+        <br/>
+        <div class="filter-box">
+            <label>Фильтр:</label>
+            <select id="filter">
+                <option value="all">Все</option>
+                <option value="clothes">Одежда</option>
+                <option value="acessories">Аксессуары</option>
+                <option value="toys">Игрушки</option>
+                <option value="food">Корм</option>
+            </select>
+        </div>
+        <br/>
+        <br/>
+            <div class="productsContainer">
+                <div class="product" data-name="Футболка" data-price="1200" data-category="clothes">
+                    <img src="Фотографии\Футболка.jpg" alt="Футболка" title="Футболка" width="300" height="300">
+                    <br/>
+                    <b><font size="+1"><a href="Футболка.html">Футболка</a></font></b>
+                    <p>1200 ₽ / шт</p>
+                    <button class="add">Добавить в корзину</button>
+                </div>
+                <div class="product" data-name="Бумажный пакет" data-price="150" data-category="acessories">
+                    <img src="Фотографии\Бумажный пакет.jpg" alt="Бумажный пакет" title="Бумажный пакет" width="300" height="300">
+                    <br/>
+                    <b><font size="+1"><a href="Бумажный пакет.html">Бумажный пакет</a></font></b>
+                    <p>150 ₽ / шт</p>
+                    <button class="add">Добавить в корзину</button>
+                </div>
+                <div class="product" data-name="Игрушка для кошек" data-price="180" data-category="toys">
+                    <img src="Фотографии\Игрушка для кошек.jpg" alt="Игрушка для кошек" title="Игрушка для кошек" width="300" height="300"/>
+                    <br/>
+                    <b><font size="+1"><a href="Игрушка для кошек.html">Игрушка для кошек</a></font></b>
+                    <p>180 ₽ / шт</p>
+                    <button class="add">Добавить в корзину</button>
+                </div>
+                <div class="product" data-name="Корм для собак - Chappi" data-price="450" data-category="food">
+                    <img src="Фотографии\Корм для собак2.jpg" alt="Корм для собак - Chappi" title="Корм для собак - Chappi" width="300" height="300"/>
+                    <br/>
+                    <b><font size="+1"><a href="Корм для собак2.html">Корм для собак - Chappi</a></font></b>
+                    <p>180 ₽ / шт</p>
+                    <button class="add">Добавить в корзину</button>
+                </div>
+                <div class="product" data-name="Кружка" data-price="600" data-category="acessories">
+                    <img src="Фотографии\Кружка.jpg" alt="Кружка" title="Кружка" width="300" height="300"/>
+                    <br/>
+                    <b><font size="+1"><a href="Кружка.html">Кружка</a></font></b>
+                    <p>600 ₽ / шт</p>
+                    <button class="add">Добавить в корзину</button>
+                </div>
+                <div class="product" data-name="Игрушка для собак" data-price="250" data-category="toys">
+                    <img src="Фотографии\Игрушка для собак.jpg" alt="Игрушка для собак" title="Игрушка для собак" width="300" height="300"/>
+                    <br/>
+                    <b><font size="+1"><a href="Игрушка для собак.html">Игрушка для собак</a></font></b>
+                    <p>250 ₽ / шт</p>
+                    <button class="add">Добавить в корзину</button>
+                </div>
+                <div class="product" data-name="Корм для собак - TiTBiT" data-price="450" data-category="food">
+                    <img src="Фотографии\Корм для собак.jpg" alt="Корм для собак - TiTBiT" title="Корм для собак - TiTBiT" width="300" height="300"/>
+                    <br/>
+                    <b><font size="+1"><a href="Корм для собак.html">Корм для собак - TiTBiT</a></font></b>
+                    <p>450 ₽ / шт</p>
+                    <button class="add">Добавить в корзину</button>
+                </div>
+                <div class="product" data-name="Корм для кошек - Whiskas" data-price="270" data-category="food">
+                    <img src="Фотографии\Корм для кошек.jpg" alt="Корм для кошек - Whiskas" title="Корм для кошек - Whiskas" width="300" height="300"/>
+                    <br/>
+                    <b><font size="+1"><a href="Корм для кошек.html">Корм для кошек - Whiskas</a></font></b>
+                    <p>270 ₽ / шт</p>
+                    <button class="add">Добавить в корзину</button>
+                </div>
+            </div> 
+        <hr>
+        <div class="Cart">
+            <p class="CartName">Корзина</p>
+            <div id="cartItems"></div>
+            <div id="cartTotal"></div>
+            <div class="cartButtons">
+                <button id="checkout">Оплатить</button>
+                <button id="clearCart">Очистить корзину</button>
+            </div>
+        </div>
+        <hr>
+    </main>
+    <footer>
+        <p>&copy; Все права защищены.</p>
+    </footer>
+    <script src="magazine.js"></script>
+</body>
+</html>
